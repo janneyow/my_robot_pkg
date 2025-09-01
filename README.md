@@ -14,7 +14,7 @@ Key ideas:
     # 1) Create workspace and clone this repo into src/
     mkdir -p ~/ros2_ws/src
     cd ~/ros2_ws/src
-    git clone <YOUR_REPO_URL> my_robot_pkg
+    git clone https://github.com/janneyow/my_robot_pkg.git
 
     # 2) Build everything (uses symlinks so Python edits don’t need rebuilds)
     cd ~/ros2_ws
